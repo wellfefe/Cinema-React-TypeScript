@@ -1,0 +1,64 @@
+{
+  "filmes": [
+    {
+      "titulo": "Eric o Brabo",
+      "sinopse": "Eric em busca dos seus sonhos",
+      "classificacao": "15",
+      "duracao": 120,
+      "genero": "acao",
+      "dataInicio": "2025-12-09",
+      "dataFim": "2025-12-16",
+      "id": "7314"
+    }
+  ],
+  "salas": [
+    {
+      "id": "81bd",
+      "numero": 10,
+      "capacidadeMaxima": 30
+    },
+    {
+      "id": "d61e",
+      "numero": 50,
+      "capacidadeMaxima": 45
+    }
+  ],
+  "sessoes": [
+    {
+      "id": "a45f",
+      "filmeId": "7314",
+      "salaId": "d61e",
+      "dataHora": "2025-12-16T22:52"
+    }
+  ],
+  "ingressos": [
+    {
+      "id": "7657",
+      "sessaoId": "a45f",
+      "tipo": "INTEIRA",
+      "valor": 50
+    },
+    {
+      "sessaoId": "a45f",
+      "tipo": "MEIA",
+      "valor": 25,
+      "id": "c4af"
+    }
+  ],
+  "lanches": [
+    {
+      "id": "b9f3",
+      "nome": "Pipoca com sal e manteiga",
+      "descricao": "Uma pipoca com sal e manteiga deliciosa",
+      "valorUnitario": 50,
+      "qtdInicial": 20
+    },
+    {
+      "id": "4852",
+      "nome": "Pipoca de doce",
+      "descricao": "pipoquinha de doce com cobertura de chocolate",
+      "valorUnitario": 28,
+      "qtdInicial": 20
+    }
+  ]
+}
